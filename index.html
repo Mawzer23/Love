@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti mi amor</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    font-family:Arial, sans-serif;
+    color:white;
+    text-align:center;
+
+    background-image:url("fondo.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+h1{
+    font-size:60px;
+    text-shadow:0 0 20px pink;
+}
+
+/* BOTON CORAZON */
+
+.heart-btn{
+    position:relative;
+    width:120px;
+    height:110px;
+    background:#ff2d75;
+    transform:rotate(-45deg);
+    border:none;
+    cursor:pointer;
+    margin-top:40px;
+}
+
+.heart-btn:before,
+.heart-btn:after{
+    content:"";
+    position:absolute;
+    width:120px;
+    height:110px;
+    background:#ff2d75;
+    border-radius:50%;
+}
+
+.heart-btn:before{
+    top:-60px;
+    left:0;
+}
+
+.heart-btn:after{
+    left:60px;
+    top:0;
+}
+
+.heart-btn:hover{
+    transform:rotate(-45deg) scale(1.1);
+}
+
+/* VIDEO */
+
+video{
+    margin-top:40px;
+    display:none;
+    max-width:80%;
+    border-radius:20px;
+    box-shadow:0 0 20px pink;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Para ti mi amor ❤️</h1>
+
+<button class="heart-btn" onclick="mostrarVideo()"></button>
+
+<video id="video" controls>
+<source src="video.mp4" type="video/mp4">
+Tu navegador no soporta video.
+</video>
+
+<script>
+
+function mostrarVideo(){
+    document.getElementById("video").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
